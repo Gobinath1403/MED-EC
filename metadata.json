@@ -1,0 +1,7 @@
+{
+  "name": "MedEC",
+  "description": "An AI-powered telemedicine platform that assists patients by analyzing symptoms, classifying case severity, and providing guidance. It offers multilingual support and generates downloadable medical reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
